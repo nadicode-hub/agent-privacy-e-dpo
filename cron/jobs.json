@@ -1,0 +1,142 @@
+{
+  "jobs": [
+    {
+      "id": "4d1a9c28e701",
+      "name": "Controllo richieste interessati e data breach aperti",
+      "prompt": "Controlla la casella privacy collegata e i registri in privacy/ per individuare nuove richieste di esercizio diritti degli interessati (DSAR: accesso, rettifica, cancellazione, opposizione, portabilità) o segnalazioni di incidenti/data breach. Esegui lo script scripts/calcola_termini_gdpr.py sui casi aperti per calcolare le ore residue del termine di 72 ore (art. 33 GDPR) e i giorni residui del termine di 30 giorni (art. 12 GDPR). Se c'è un caso urgente o nuovo, apri subito la scheda operativa e proponi l'escalation al DPO; se non ci sono novità né casi aperti, scrivilo in due righe.",
+      "skills": [
+        "data-breach-e-richieste-interessati"
+      ],
+      "skill": "data-breach-e-richieste-interessati",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 8 * * 1-5",
+        "display": "30 8 * * 1-5"
+      },
+      "schedule_display": "30 8 * * 1-5",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:00:00.000000+01:00",
+      "next_run_at": "2026-12-02T08:30:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "5e2b8d39f802",
+      "name": "Revisione mensile nomine fornitori, informative e scadenze privacy",
+      "prompt": "Esegui la verifica mensile dello stato privacy aziendale: 1) fornitori nuovi o attivi privi di nomina a Responsabile Esterno art. 28 firmata o con trasferimenti extra-UE da verificare; 2) dipendenti assunti senza lettera di autorizzazione art. 29 o cessati la cui casella email risulta ancora attiva (secondo le linee guida del Garante); 3) verifica semestrale/annuale degli Amministratori di Sistema, stato delle informative (clienti, fornitori, dipendenti, videosorveglianza, sito/cookie) e nuovi strumenti IA da registrare nel registro AI Act / L. 132/2025. Produci un riepilogo operativo pronto per il DPO.",
+      "skills": [
+        "nomine-dpa-e-informative",
+        "registro-trattamenti-e-dpia"
+      ],
+      "skill": "nomine-dpa-e-informative",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 1 * *",
+        "display": "0 9 1 * *"
+      },
+      "schedule_display": "0 9 1 * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:00:00.000000+01:00",
+      "next_run_at": "2027-01-01T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "6f3c7e40a903",
+      "name": "Novità del Garante e conformità privacy della settimana",
+      "prompt": "Verifica le novità pubblicate nell'ultima settimana da Garante per la protezione dei dati personali, EDPB, ACN (sovrapposizioni NIS2) e quadro normativo italiano/UE su IA (AI Act UE e Legge 132/2025) che hanno impatto pratico su una PMI italiana, filtrando in base ai trattamenti mappati in privacy/mappa.md. Riassumi in massimo mezza pagina solo ciò che richiede un'azione o una verifica con il DPO, citando sempre la fonte ufficiale e la data del provvedimento.",
+      "skills": [
+        "registro-trattamenti-e-dpia",
+        "nomine-dpa-e-informative"
+      ],
+      "skill": "registro-trattamenti-e-dpia",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 3",
+        "display": "0 9 * * 3"
+      },
+      "schedule_display": "0 9 * * 3",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:00:00.000000+01:00",
+      "next_run_at": "2026-12-02T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-12-01T09:00:00.000000+01:00"
+}
