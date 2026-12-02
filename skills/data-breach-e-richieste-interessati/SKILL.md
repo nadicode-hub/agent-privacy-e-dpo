@@ -15,6 +15,10 @@ non si calcolano a spanne. Usa sempre lo script deterministico
 `scripts/calcola_termini_gdpr.py` e non inviare mai comunicazioni esterne senza
 approvazione esplicita del Titolare e del DPO/legale.
 
+Prima di attivare un'escalation, leggi dalla Conoscenza viva del Brain
+(`company_brain_knowledge` via `tool_call`) i contatti aggiornati di DPO,
+referente IT, Titolare e la procedura interna di escalation.
+
 ## Calcolo deterministico dei termini
 
 Lo script calcola con precisione:
@@ -55,8 +59,10 @@ credenziali):
    registra in `privacy/registro-violazioni.csv` l'ora esatta in cui l'azienda
    ha avuto conoscenza della violazione (da lì partono le **72 ore**).
 2. **Allerta immediata**: segnala subito alla persona responsabile, all'IT (per
-   contenimento e conservazione log) e al DPO/consulente privacy.
-3. **Raccogli i fatti essenziali** per il DPO (senza copiare i dati trafugati):
+   contenimento e conservazione log) e al DPO/consulente privacy secondo i
+   contatti nel Brain.
+3. **Raccogli i fatti essenziali** per il DPO (senza copiare i dati trafugati
+   né nei file locali né nel Brain):
    - cosa è accaduto, quando è iniziato e quando è stato scoperto;
    - natura della violazione (riservatezza / integrità / disponibilità);
    - categorie e numero approssimativo di interessati e di record coinvolti;
@@ -64,9 +70,9 @@ credenziali):
      smarrito riduce drasticamente il rischio);
    - misure di contenimento già prese e misure proposte.
 4. **Valutazione rischio e bozza notifica**: prepara il riepilogo dei campi
-   richiesti dal portale telematico del Garante (art. 33) e l'eventuale bozza di
-   comunicazione agli interessati (art. 34, se rischio elevato), lasciando al
-   DPO/legale e al Titolare la decisione se notificare.
+   richiesti dal portale telematico del Garante (art. 33) e l'eventuale bozza
+   di comunicazione agli interessati (art. 34, se rischio elevato), lasciando
+   al DPO/legale e al Titolare la decisione se notificare.
 5. **Registro interno obbligatorio (art. 33 c. 5)**: anche quando il DPO decide
    che il rischio è improbabile e NON si notifica al Garante, documenta fatti,
    effetti, motivazione della non notifica e rimedi nel registro violazioni.
@@ -82,13 +88,19 @@ limitazione, portabilità, opposizione al marketing):
    scrive (es. email generica senza riscontro), proponi di chiedere solo il
    minimo dato necessario alla verifica (senza pretendere copie di documenti di
    identità quando bastano riscontri meno invasivi).
-3. **Raccolta interna per sistemi**: prepara la checklist dei sistemi in cui
-   cercare (CRM, gestionale, posta, HR, fornitori art. 28) e verifica se
-   esistono obblighi di legge che impediscono la cancellazione (es. fatture da
-   conservare 10 anni ai sensi del codice civile/fiscale: si cancella il
-   marketing, si conservano i dati fiscali spiegandolo chiaramente).
+3. **Raccolta interna per sistemi**: prepara la checklist dei sistemi reali
+   dell'azienda (ricavati dal Brain e dal Registro art. 30: CRM, gestionale,
+   posta, HR, fornitori art. 28) e verifica se esistono obblighi di legge che
+   impediscono la cancellazione (es. fatture da conservare 10 anni ai sensi del
+   codice civile/fiscale: si cancella il marketing, si conservano i dati
+   fiscali spiegandolo chiaramente).
 4. **Bozza di riscontro**: redigi la risposta chiara, concisa e trasparente per
    approvazione del Titolare / DPO; se la richiesta è complessa, segnala entro
    il giorno 20 la necessità di comunicare la proroga motivata entro i 30 giorni.
 5. **Archivia la prova di riscontro** e aggiorna lo stato in `chiusa` solo dopo
    l'invio confermato dalla persona responsabile.
+
+Se durante incidenti o DSAR emergono attriti ricorrenti (es. tempi lunghi di
+reperimento log IT o mancata cifratura dei portatili), annotali in silenzio con
+data ed episodio in `privacy/miglioramenti-osservati.md` per la revisione
+mensile.

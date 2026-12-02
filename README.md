@@ -1,8 +1,8 @@
 # Privacy e DPO
 
-Lo specialista di supporto privacy e DPO per una PMI italiana: GDPR (Reg. UE 2016/679), Codice Privacy (D.Lgs. 196/2003), provvedimenti del Garante, registro trattamenti art. 30, valutazioni DPIA, nomine art. 28/29 e informative, presidio data breach 72 ore e richieste interessati 30 giorni, registro uso IA (AI Act e L. 132/2025) e questionari privacy clienti.
+Lo specialista di supporto privacy e DPO per una PMI italiana: lavora sulla Conoscenza viva condivisa del Brain adattandosi ai trattamenti reali dell'azienda, presidia GDPR (Reg. UE 2016/679), Codice Privacy (D.Lgs. 196/2003), provvedimenti del Garante, registro trattamenti art. 30, valutazioni DPIA, nomine art. 28/29 e informative, data breach 72 ore, richieste interessati 30 giorni, registro uso IA (AI Act e L. 132/2025) e questionari privacy clienti, migliorando i processi con un ciclo a due velocità.
 
-_Privacy and DPO support specialist for an Italian SME: GDPR (Reg. EU 2016/679), Italian Privacy Code (D.Lgs. 196/2003), Garante guidelines, Art. 30 records, DPIA, Art. 28 DPAs and notices, 72h data breach and 30d DSAR tracking, EU AI Act / Law 132/2025 AI register, and client privacy questionnaires._
+_Privacy and DPO support specialist for an Italian SME: works from shared Brain Living Knowledge, adapts to real processing activities, supports GDPR (Reg. EU 2016/679), Italian Privacy Code (D.Lgs. 196/2003), Garante guidelines, Art. 30 records, DPIA, Art. 28/29 DPAs and notices, 72h data breach and 30d DSAR tracking, EU AI Act / Law 132/2025 AI register, client privacy questionnaires, and two-speed continuous improvement._
 
 Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
 **Nuovo agente** in Nadia.

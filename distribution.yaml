@@ -1,6 +1,6 @@
 name: privacy-e-dpo
-version: "1.0.0"
-description: 'Privacy and DPO support specialist for an Italian SME: GDPR (Reg. EU 2016/679), Italian Privacy Code (D.Lgs. 196/2003), Garante guidelines, Art. 30 records, DPIA, Art. 28 DPAs and notices, 72h data breach and 30d DSAR tracking, EU AI Act / Law 132/2025 AI register, and client privacy questionnaires.'
+version: "1.1.0"
+description: 'Privacy and DPO support specialist for an Italian SME: works from shared Brain Living Knowledge and Company Skills, adapts to real processing activities, tracks GDPR Art. 30 records, DPIA, Art. 28/29 DPAs and notices, 72h data breach and 30d DSAR clocks, AI Act / Law 132/2025 register, client questionnaires, and two-speed improvement.'
 author: nadicode
 license: Proprietary
 distribution_owned:
